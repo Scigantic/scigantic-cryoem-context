@@ -1,5 +1,8 @@
 # scigantic-cryoem-context
 
+[![CI](https://github.com/Scigantic/scigantic-cryoem-context/actions/workflows/ci.yml/badge.svg)](https://github.com/Scigantic/scigantic-cryoem-context/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/Scigantic/scigantic-cryoem-context)](https://github.com/Scigantic/scigantic-cryoem-context/blob/main/LICENSE)
+
 Reference context for cryo-EM ingestion on a Kafka bus.
 
 A facility's ingestion pipeline publishes one event per file it sees. This
@@ -11,7 +14,8 @@ voltage is marked `fail` before it reaches processing.
 
 Rust library plus one binary, `cryoem-context-bridge`. Kafka through
 librdkafka (vendored, with TLS). Reference data from the public EBI REST APIs,
-cached in memory.
+cached in memory. The archives it reads from, EMDB and EMPIAR, can also be
+browsed and opened in a hosted notebook in the [Scigantic catalog](https://scigantic.com).
 
 ## Run
 
